@@ -4,7 +4,7 @@ from datetime import date, timedelta
 
 import matplotlib.pyplot as plt
 
-START_BALANCE = 1000.00          
+START_BALANCE = 1616.66     # $4850 total dining dollars / 3 quarters           
 START_DATE = date(2027, 1, 4)    
 END_DATE = date(2027, 3, 20)     
 FILE_NAME = "purchases.csv"
